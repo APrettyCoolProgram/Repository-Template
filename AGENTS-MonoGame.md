@@ -24,6 +24,7 @@ Read this master file first, then the relevant specialist before acting. Special
 | Add or update C# XML comments | [Dotnet-CSharp-XmlDocumentation.agent.md](.github/agents/Dotnet-CSharp-XmlDocumentation.agent.md) |
 | Technical guides, manuals, non-root READMEs, operational docs | [Dotnet-CSharp-TechnicalDocumentationAndManuals.agent.md](.github/agents/Dotnet-CSharp-TechnicalDocumentationAndManuals.agent.md) |
 | Create, review or update the repository-root README.md | [Repository-Readme.agent.md](.github/agents/Repository-Readme.agent.md) |
+| Create, review or update CHANGELOG.md and release entries | [Repository-Changelog.md](.github/agents/Repository-Changelog.md) |
 | Project structure and runtime diagrams | [Dotnet-CSharp-ProjectFlowcharts.agent.md](.github/agents/Dotnet-CSharp-ProjectFlowcharts.agent.md) |
 | Cleanup, technical debt and behavior-preserving modernization | [Dotnet-Janitor.agent.md](.github/agents/Dotnet-Janitor.agent.md) |
 | Commit messages and summaries for GitHub Desktop | [GitHub-CommitMessage.md](.github/agents/GitHub-CommitMessage.md) |
