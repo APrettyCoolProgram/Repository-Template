@@ -26,7 +26,7 @@ Read this master file first, then the relevant specialist before acting. Special
 | Create, review or update the repository-root README.md | [Repository-Readme.agent.md](.github/agents/Repository-Readme.agent.md) |
 | Project structure and runtime diagrams | [Dotnet-CSharp-ProjectFlowcharts.agent.md](.github/agents/Dotnet-CSharp-ProjectFlowcharts.agent.md) |
 | Cleanup, technical debt and behavior-preserving modernization | [Dotnet-Janitor.agent.md](.github/agents/Dotnet-Janitor.agent.md) |
-| Series conventions for this game: repository layout, AppData-first design, naming, header stamps, making-of journal | `Dungine-Series-Conventions.md` (not yet added to `.github/agents/`) |
+| Commit messages and summaries for GitHub Desktop | [GitHub-CommitMessage.md](.github/agents/GitHub-CommitMessage.md) |
 
 For significant implementation work: plan → code → test → document as needed. Formatting is a separate pass when needed; janitorial work is not an automatic part of every task. Review-only requests never authorize edits. For pasted code edits, return the entire supplied file or the exact supplied selection, preserving its boundaries; if no edits are necessary, say so rather than repeating unchanged code. If a linked file cannot be read, disclose that limitation and work within the clearly authorized scope or request the file.
 
